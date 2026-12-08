@@ -42,6 +42,7 @@ app.get('/',(req,res)=> {
     res.send("Welcome")
 })
 /////// run server /////////////////
-app.listen(3000,()=> {
+const port = 3000
+app.listen(port,()=> {
     console.log("Server is Running........")
 })
